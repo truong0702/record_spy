@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_ui-id-38</name>
+   <tag></tag>
+   <elementGuidId>fc5d0ee3-6ddd-423c-93d2-51090f83cb58</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 7)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ui-menu-item:nth-child(7) .ui-menu-item-wrapper</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8ff8b11d-34be-4b37-b374-544307019d58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-38</value>
+      <webElementGuid>5e9dfc3f-6991-4546-9ced-a796cf2d06e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>f172a9e7-3579-442c-b7be-0f1c8e2ce1e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-menu-item-wrapper</value>
+      <webElementGuid>4ebfa140-0a32-43e5-9443-9531cf799440</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Cycle light(sm)</value>
+      <webElementGuid>f5a75a18-7fc0-4e66-8269-3f4de97be1a0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-eed2894e6054a7c558dda196ce6b960f</value>
+      <webElementGuid>c898b46e-c900-43d2-87f1-2edd1f37bf20</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 7)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>11bcc21c-0467-4557-b34d-ea54201d7b4b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 7)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>ab4f813c-9f43-4c58-aaa9-199016765755</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'ui-id-38' and (text() = 'Cycle light(sm)' or . = 'Cycle light(sm)')]</value>
+      <webElementGuid>174f9630-4371-471c-a82f-c174f5cc7d96</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

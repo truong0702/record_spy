@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_ui-id-2</name>
+   <tag></tag>
+   <elementGuidId>7cc57cff-47de-46fd-a610-0cd9e63d610f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ui-menu-item:nth-child(1) .ui-menu-item-wrapper</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>31f3cdf3-2dcc-483c-bf03-58b5d0b4fcdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-2</value>
+      <webElementGuid>4b3482a9-0832-4d88-b5c7-d4de0ee21d53</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>6981a9aa-3e67-4796-a319-832c6c59c59f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-menu-item-wrapper</value>
+      <webElementGuid>eb1552e8-adf6-42b2-8762-c3b240942983</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Backpack(B)</value>
+      <webElementGuid>c3fe1bda-224a-435c-a3b1-3906853b9927</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b9eb0faa4150c1ac2bd37802f1635cd9</value>
+      <webElementGuid>76353481-f577-4105-9f29-f6b60bfdfaa5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>be12c13d-c33b-4eba-8ef9-28eaacbd8e9e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ui-menu-item-wrapper ')]</value>
+      <webElementGuid>cbd9329a-44f2-4f5f-9402-59f411b41dc6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'ui-id-2' and (text() = 'Backpack(B)' or . = 'Backpack(B)')]</value>
+      <webElementGuid>2655b6aa-411a-4a85-8b3e-b6563f305a73</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_add_new_payment_type</name>
+   <tag></tag>
+   <elementGuidId>907e68a3-a033-4aa1-8ec2-9362783194bd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'add_new_payment_type']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#add_new_payment_type</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2ab635f7-2c63-4a96-92cd-847a5e7b5349</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1c3685aa-b164-417e-9ca3-28e6da48a3f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>add_new_payment_type</value>
+      <webElementGuid>933ab483-782f-4344-875e-4b8d9932010a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-success w-md m-b-5</value>
+      <webElementGuid>9ac0d408-e01b-4f08-9917-e28795443208</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Add New Payment Method</value>
+      <webElementGuid>837aabb8-24a0-45d2-a643-3494dbacf4d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8bfd79510aa0e0a1cf475a8fcfa5c29e</value>
+      <webElementGuid>962cdf80-5d3b-4523-8f92-800fadd2b88d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'add_new_payment_type']</value>
+      <webElementGuid>28bf57c7-4ae1-4c65-8b0e-02c37892eab3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'add_new_payment_type']</value>
+      <webElementGuid>2174919f-625e-4c43-86ec-2b43ca7cba1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'add_new_payment_type' and (text() = 'Add New Payment Method' or . = 'Add New Payment Method')]</value>
+      <webElementGuid>b0efb2d3-31f3-4357-9a35-06d38eeeddf5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
